@@ -1,2 +1,3 @@
 testing version
 testing stash
+testing direct edition
